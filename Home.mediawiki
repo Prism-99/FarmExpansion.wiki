@@ -1,5 +1,15 @@
-Welcome to the Farm Expansion wiki!
+Welcome to the Farm Expansion II wiki!
 
+Farm Expansion II is a continuation of the original FarmExpansion mod from AdvizeGH.  It has matured from a single hard coded expansion to a framework supporting modder definable content packs with farm maps that can be used as additional farming land.
+
+The expansion farm supports:
+* Barns
+** all of the vanilla animals
+* Coops
+** all of the vanilla animals
+* Shed
+* Silo
+* Jumino Huts
 
 File structure:
 
