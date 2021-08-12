@@ -13,6 +13,6 @@ Mod Folder
                |----- world_map.png
 </pre>
 
-* manifest.json - standard SMAPI manifest file.    
+* [[manifest.json]] - standard SMAPI content pack manifest file.    
 * [[Expansion Pack Configuration File|expansion.json]] - configuration file format.
 
