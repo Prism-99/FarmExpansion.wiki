@@ -5,10 +5,10 @@ The following flags are defined:
 ** the player is dating the NPC
 * J
 ** the Player completed the JoJa warehouse
-* M
-** the Player has at least M money
+* M N
+** the Player has at least N money
 * O NPCName
-** the Player is married to NPC
+** the Player is married to NPCName
 * S N
 ** the Player has seen Secret Note N
 * b N
@@ -34,5 +34,6 @@ The following flags are defined:
 * lv N SkillId
 ** the Player has reached skill level N for Skill SkillId
 
+Conditions are separated with a forward slash '/' and then can be multiple conditions using the same Flag Id.
 
 
