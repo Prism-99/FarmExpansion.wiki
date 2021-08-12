@@ -1,6 +1,38 @@
 The following flags are defined:
 * y N
-** must be at least year y
+** must be at least year N
 * D NPCName
 ** the player is dating the NPC
-\\
+* J
+** the Player completed the JoJa warehouse
+* M
+** the Player has at least M money
+* O NPCName
+** the Player is married to NPC
+* S N
+** the Player has seen Secret Note N
+* b N
+** the Player has reached mine level N
+* e E
+** the Player has seen event E
+* f NPCName N
+** the Player has at least N friendship points with NPCName
+* j
+** the Player has played more than j days
+* k EventId
+** the Player has not seen Event EventId
+* l MailId
+** the Player has not received mail MailId
+*m N
+** the Player has earned at least N gold
+* n MailId
+** the Player has received mail MailId
+* o NPCName
+** the Player is not married to NPCName
+* q Answer
+** the Player has dialog answer Answer
+* lv N SkillId
+** the Player has reached skill level N for Skill SkillId
+
+
+
