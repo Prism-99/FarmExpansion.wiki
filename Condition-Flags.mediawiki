@@ -1,4 +1,4 @@
-The following flags are defined:
+The following flags are defined (these are a subset of the standard Event flags):
 * y N
 ** must be at least year N
 * D NPCName
