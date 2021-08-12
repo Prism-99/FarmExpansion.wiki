@@ -1,6 +1,6 @@
 Welcome to the Farm Expansion II wiki!
 
-Farm Expansion II is a continuation of the original FarmExpansion mod from AdvizeGH.  It has matured from a single hard coded expansion to a framework supporting modder definable content packs with farm maps that can be used as additional farming land.
+Farm Expansion II is a continuation of the original FarmExpansion mod from AdvizeGH.  I have continued his vision and matured the mod from a single hard coded expansion to a framework supporting modder definable content packs with farm maps that can be used as additional farming land.
 
 The expansion farm supports:
 * Barns
