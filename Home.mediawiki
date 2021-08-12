@@ -14,4 +14,4 @@ Mod Folder
 </pre>
 
     
-* [[Expansion Pack Configuration File]]
+* [[Expansion Pack Configuration File|expansion.json]]
