@@ -9,12 +9,12 @@ The following flags are defined (these are a subset of the standard Event flags)
 ** the Player has at least N money
 * O NPCName
 ** the Player is married to NPCName
-* S N
-** the Player has seen Secret Note N
+* S NoteId
+** the Player has seen Secret Note NoteId
 * b N
 ** the Player has reached mine level N
-* e E
-** the Player has seen event E
+* e EventId
+** the Player has seen event EventId
 * f NPCName N
 ** the Player has at least N friendship points with NPCName
 * j
