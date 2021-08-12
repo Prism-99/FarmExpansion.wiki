@@ -1,0 +1,6 @@
+The following flags are defined:
+* y N
+** must be at least year y
+* D NPCName
+** the player is dating the NPC
+\\
