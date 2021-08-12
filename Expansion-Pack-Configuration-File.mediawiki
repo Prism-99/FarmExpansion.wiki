@@ -1,5 +1,6 @@
 expansion.json:
 
+<pre>
 "LocationName": "NorthWest",
   "DisplayName": "North West",
   "ParentMap": "Backwoods",
@@ -12,3 +13,4 @@ expansion.json:
   "MailContent": "Congratulations, you have just purchased the Classic parcel of land to the north-west of the Farm.[#]Land Purchase",
   "LocationDefinition": "-1/-1/-1/-1/-1/-1/-1/-1/382 .05 770 .1 390 .25 330 1",
   "WorldMapLocation": 
+</pre>
