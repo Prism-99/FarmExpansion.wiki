@@ -11,7 +11,16 @@ The expansion farm supports:
 * Silo
 * Jumino Huts
 
-Expansion packs are author definable as to when the land can be sold and for how much.  Land be given to the Player after the requirements are met or the land can be put on sale when the requirements are met. 
+Expansion packs are author definable:
+* when the land can be sold
+* how much the land costs
+* the land's world map location
+* thumbnails for the world map and for sale add
+* patching to be done to the target map
+* warps to and from the new land  
+
+
+Land be given to the Player after the requirements are met or the land can be put on sale when the requirements are met. 
 
 Land can be available:
 *  after X number of game days for price Y
