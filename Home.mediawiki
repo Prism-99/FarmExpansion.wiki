@@ -20,14 +20,14 @@ Expansion packs are author definable:
 * warps to and from the new land  
 
 
-Land be given to the Player after the requirements are met or the land can be put on sale when the requirements are met. 
+Land can be given to the Player after the requirements are met or the land can be put on sale when the requirements are met. 
 
 Land can be available:
 *  after X number of game days for price Y
 * the Player reaches skill level X for skill Y
 * the Player marries an NPC and family land is added to the Farmer's land
 * complete Quest X and the land can be given or sold to the Player
-* [[Prequisite Flags|All defined flags]]
+* [[Condition Flags|All defined flags]]
 
 File structure:
 
