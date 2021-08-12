@@ -3,12 +3,14 @@ Welcome to the FarmExpansion wiki!
 
 File structure:
 
+<pre>
 Mod Folder 
       |----- manifest.json
       |----- expansion.json
       |----- assets
                |----- map.tbin
 
+</pre>
 
     
 * [[Expansion Pack Configuration File]]
