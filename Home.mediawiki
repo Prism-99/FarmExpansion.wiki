@@ -60,7 +60,7 @@ Currently the grid is a 3x3 box with a single additional location at the top rig
 {|
 |7
 |4 
-|2 
+|1
 |0
 |-
 | 8 
