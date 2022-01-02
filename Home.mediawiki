@@ -10,6 +10,9 @@ The expansion farm supports:
 * Shed
 * Silo
 * Jumino Huts
+* Animals
+** all vanilla animals
+** Supports BFAV animals
 
 Expansion packs are author definable:
 * when the land can be sold
