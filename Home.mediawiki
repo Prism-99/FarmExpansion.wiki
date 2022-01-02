@@ -56,7 +56,7 @@ In order to make adding a new Farm less difficult, the SDR framework has a grid 
 
 Currently the grid is a 3x3 box with a single additional location at the top right of the grid layout.  
 
-|--_|---|---|---|
+|---|---|---|---|
 | 7 | 4 | 1 | 0 |
 | 8 | 5 | 2 |   |
 | 9 | 6 | 3 |   |
