@@ -80,7 +80,12 @@ The top right piece of land is the first grid location to be filled.  Additional
 Auto mapping only has 1 basic requirement:
 * the Farm map needs to have an exit path on each of the map sides
 
+A strongly suggested optional requirement is a Cave Entrance, to be used in the Farm Expansion Warp Network
+
 In the expansion.json file the mod author provides the coordinates of the 4 entrances and SDR uses those values to patch in path blocks when the Farm has not been activated.  When the Farm is activated, SDR removes the path blocks to Farms beside the new map and warps are added to the neighbours of the new Farm.
+
+=== Farm Expansion Warp Network ===
+As the player's Farm network can be very big SDR provides a warp network to move the Player between Expansion Farms.  If the expansion.json file specifies Cave Entrance point, SDR will add the coordinates supplied to the list of warp locations given to the User in the Farm Expansion Warp Room.
 
 == Adding A Map ==
 There are 2 ways to add a new Farm map:
