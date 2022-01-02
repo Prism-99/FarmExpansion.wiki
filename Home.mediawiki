@@ -51,11 +51,10 @@ Mod Folder
 ** mini_map.png - a thumbnail image of the land that is displayed on the For Sale sign board in Town.
 ** world_map.png - the image to be merged into the Stardew world map
 ==Auto Mapping ==
-=== Grid Layout ===
 In order to make adding a new Farm less difficult, the SDR framework has a grid of locations that mods can be auto mapped into without the mod author needing to deal with all the fun of trying to integrate their Farm into the game.
 
+=== Grid Layout ===
 Currently the grid is a 3x3 box with a single additional location at the top right of the grid layout.  
-
 
 {|
 |7
@@ -63,19 +62,24 @@ Currently the grid is a 3x3 box with a single additional location at the top rig
 |1
 |0
 |-
-| 8 
-| 5 
-| 2 
+|8 
+|5 
+|2 
 |   
 |-
 |9 
-| 6 
-| 3 
+|6 
+|3 
 |   
 |}
 
 
 The top right piece of land is the first grid location to be filled.  Additional Farms are mapped into the grid from top to bottom, right to left.
+=== Auto Map Requirements ===
+Auto mapping only has 1 basic requirement:
+* the Farm map needs to have an exit path on each of the map sides
+
+In the expansion.json file the mod author provides the coordinates of the 4 entrances and SDR uses those values to patch in path blocks when the Farm has not been activated.  When the Farm is activated, SDR removes the path blocks to Farms beside the new map and warps are added to the neighbours of the new Farm.
 
 == Adding A Map ==
 There are 2 ways to add a new Farm map:
