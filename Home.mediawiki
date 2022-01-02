@@ -58,12 +58,12 @@ Currently the grid is a 3x3 box with a single additional location at the top rig
 
 _________________
 | 7 | 4 | 1 | 0 |
-
 _________________
 | 8 | 5 | 2 |   |
 _________________
 | 9 | 6 | 3 |   |
 
+_________________
 
 The top right piece of land is the first grid location to be filled.  Additional Farms are mapped into the grid from top to bottom, right to left.
 
