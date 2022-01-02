@@ -36,7 +36,7 @@ Mod Folder
       |----- manifest.json
       |----- expansion.json
       |----- assets
-               |----- map.tbin
+               |----- map.tmx
                |----- mini_map.png
                |----- world_map.png
 </pre>
@@ -44,7 +44,7 @@ Mod Folder
 * [[manifest.json]] - standard SMAPI content pack manifest file.    
 * [[expansion.json]] - configuration file format.
 * assets folder
-** map.tbin - standard tbin file used for Stardew Valley mapping
+** map.tmx- standard TMX map file used for Stardew Valley mapping
 ** mini_map.png - a thumbnail image of the land that is displayed on the For Sale sign board in Town.
 ** world_map.png - the image to be merged into the Stardew world map
 
