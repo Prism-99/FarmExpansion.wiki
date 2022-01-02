@@ -50,6 +50,7 @@ Mod Folder
 ** map.tmx- standard TMX map file used for Stardew Valley mapping
 ** mini_map.png - a thumbnail image of the land that is displayed on the For Sale sign board in Town.
 ** world_map.png - the image to be merged into the Stardew world map
+
 ==Auto Mapping ==
 In order to make adding a new Farm less difficult, the SDR framework has a grid of locations that mods can be auto mapped into without the mod author needing to deal with all the fun of trying to integrate their Farm into the game.
 
