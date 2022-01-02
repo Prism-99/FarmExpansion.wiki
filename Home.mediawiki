@@ -51,3 +51,7 @@ Mod Folder
 ** mini_map.png - a thumbnail image of the land that is displayed on the For Sale sign board in Town.
 ** world_map.png - the image to be merged into the Stardew world map
 
+== Adding A Map ==
+There are 2 ways to add a new Farm map:
+* as part of the grid layout of SDR
+* as a custom addition connecting to a location specified by the [[Advanced Expansion File]] file
