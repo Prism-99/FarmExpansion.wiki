@@ -3,8 +3,7 @@ expansion.json:
 <pre>
 "LocationName": "NorthWest",
 "DisplayName": "North West",
-"ParentMap": "Backwoods",
-"MapName": "FarmExpansion.tbin",
+"MapName": "FarmExpansion.tmx",
 "Description": "Classic map to the north-west of the farm, off the Back Woods trail.",
 "Cost": 100,
 "Requirements": "j 2",
@@ -18,8 +17,17 @@ expansion.json:
       "Top": 64,
       "Width": 35,
       "Height": 25
+    },
+"CaveEntrance": {
+    "WarpIn": {
+      "X": 139,
+      "Y": 6
+    },
+    "WarpOut": {
+      "X": 139,
+      "Y": 5
     }
-   ,
+  }
 "TilePatches": {
     "0": {
       "Item1": [
@@ -69,7 +77,6 @@ expansion.json:
         }
       ],
       "Item3": [
-
         {
           "Layer": 1,
           "X": 0,
