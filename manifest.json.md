@@ -11,7 +11,7 @@ Example of a FarmExpansion manifest file:
     "UpdateKeys": [],
     "ContentPackFor":
     {
-        "UniqueID": "prism99.advize.FarmExpansionFW"
+        "UniqueID": "prism99.advize.stardewrealty"
     }
 }
 </pre>
