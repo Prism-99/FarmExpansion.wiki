@@ -87,7 +87,8 @@ In the expansion.json file the mod author provides the coordinates of the 4 entr
 === Farm Expansion Warp Network ===
 As the player's Farm network can be very big SDR provides a warp network to move the Player between Expansion Farms.  If the expansion.json file specifies Cave Entrance point, SDR will add the coordinates supplied to the list of warp locations given to the User in the Farm Expansion Warp Room.
 
-== Adding A Map ==
+== Adding An Expansion ==
 There are 2 ways to add a new Farm map:
-* as part of the grid layout of SDR
-* as a custom addition connecting to a location specified by the [[Advanced Expansion File]] file
+* [[Auto Mapping]] - the expansion is mapped into the grid layout of SDR
+* [[Custom Mapping]] - the expansion is mapped into a location specified in the Content Pack
+
