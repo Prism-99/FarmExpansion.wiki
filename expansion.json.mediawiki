@@ -1,5 +1,3 @@
-expansion.json:
-
 <pre>
 "LocationName": "NorthWest",
 "DisplayName": "North West",
