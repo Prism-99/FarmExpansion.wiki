@@ -43,8 +43,8 @@ Mod Folder
                |----- world_map.png
 </pre>
 
-* [[Basic Expansion File|manifest.json]] - standard SMAPI content pack manifest file.    
-* [[expansion.json]] - configuration file format.
+* [[manifest.json]] - standard SMAPI content pack manifest file.    
+* [[Basic Expansion File|expansion.json]] - configuration file format.
 * assets folder
 ** map.tmx- standard TMX map file used for Stardew Valley mapping
 ** mini_map.png - a thumbnail image of the land that is displayed on the For Sale sign board in Town.
