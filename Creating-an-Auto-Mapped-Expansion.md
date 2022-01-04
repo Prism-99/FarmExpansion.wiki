@@ -28,7 +28,9 @@ Sample entry for an exit:
     }
 </pre>
 
-Optionally the the coordinates for a sign post can be supplied and a sign post indicating the name of the next expansion will be inserted into your map
+## Options
+### Sign Post
+The coordinates for a sign post can be supplied and a sign post indicating the name of the next expansion will be inserted into your map
 
 <pre>
 "Sign": {
@@ -41,6 +43,21 @@ Optionally the the coordinates for a sign post can be supplied and a sign post i
 }
 </pre>
 
+### Warp Cave Entrance
+The coordinates of a cave entrance on your map can be provided to allow the player to use the Farm Expansion Warp Network to get to your expansion.
+
+<pre>
+ "CaveEntrance": {
+    "WarpIn": {
+      "X": 42,
+      "Y": 6
+    },
+    "WarpOut": {
+      "X": 42,
+      "Y": 5
+    }
+  }
+</pre>
 
 # Artwork
 Two PNG files are required for the content pack:
