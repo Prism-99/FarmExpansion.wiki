@@ -74,16 +74,18 @@ In the expansion.json file you also specify some meta data about the mod:
      "DisplayName": "Classic Farm",
      "Description": "Classic map to that was part of the original version.",
      "Cost": 0,
-     "Requirements": ""
+     "Requirements": "",
      "LocationDefinition": "-1/-1/-1/-1/708 -1/708 -1/-1/-1/382 .05 770 .1 390 .25 330 1",
+     "StockedPonds": true,
      "SeasonOverride":""
 </pre>
 * LocationName - a unique name that will be used internally to reference your expansion
 * DisplayName - the name to be displayed by SDR aware mods
 * Description - a description of the land that will be shown on the For Sale board
 * Cost - how many gold pieces purchase the expansion
-* Requirements - any requirements the player must meet before the expansion is available 
+* Requirements - any requirements the player must meet before the expansion is available (see [[Condition Flags]] for details)
 * LocationDefinition - this defines the Foraging, Artifact and fish details (see [Modding Wiki](https://stardewvalleywiki.com/Modding:Location_data) for details)
+* StockedPonds - setting this to true will ensure that any ponds in your expansion will only have the fish you have defined.
 * SeasonOverride - specify a permanent season for your expansion
 
 You can also specify an email to be sent to the player upon purchase of your expansion.
