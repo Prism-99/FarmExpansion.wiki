@@ -90,5 +90,5 @@ As the player's Farm network can be very big SDR provides a warp network to move
 == Adding An Expansion ==
 There are 2 ways to add a new Farm map:
 * [[Creating an Auto Mapped Expansion|Auto Mapping]] - the expansion is mapped into the grid layout of SDR
-* [[Custom Mapping]] - the expansion is mapped into a location specified in the Content Pack
+* [[Creating a Manually Mapped Expansion|Custom Mapping]] - the expansion is mapped into a location specified in the Content Pack
 
