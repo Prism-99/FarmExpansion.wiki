@@ -10,8 +10,8 @@ The expansion farm supports:
 * Junimo Huts
 * Animals
 * Ponds
-** all vanilla animals
-** Supports BFAV animals
+* all vanilla animals
+* Supports BFAV animals
 
 Expansion packs are author definable:
 * when the land can be sold
