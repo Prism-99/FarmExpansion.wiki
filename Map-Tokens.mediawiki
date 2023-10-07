@@ -4,5 +4,11 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 Token
 |Purpose
 |Notes
+|-
+|colspan="3"|Entrances
+|-
+|north
+|
+|
 |}
 
