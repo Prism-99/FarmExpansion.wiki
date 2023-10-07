@@ -24,5 +24,24 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |
 |-
 |colspan="3"|Signs
+|-
+|northsign
+|
+|
+|-
+|eastsign
+|
+|
+|-
+|southsign
+|
+|
+|-
+|westsign
+|
+|
+|-
+|colspan="3"|Fish Areas
+
 |}
 
