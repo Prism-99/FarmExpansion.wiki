@@ -73,7 +73,7 @@ Fish area sub tokens are used to provide additional details about the area.
 |-
 |spring
 |A space delimited list of 'fishid chance'. FishId is the objectId of the fish and chance is a float between 0 and 1. 
-Example: 
+<br>Example: 
 |
 |-
 |summer
