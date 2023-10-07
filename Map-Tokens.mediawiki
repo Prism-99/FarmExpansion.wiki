@@ -3,61 +3,48 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 {|
 !Token
 !Purpose
-!Notes
 |-
 |colspan="3"|Entrances
 |-
 |north
 |Defines the northern entrance to the expansion.  You can use multiple tokens to set the width of the entrance.  These tokens will be used to define the warp in and out points.
-|
 |-
 |east
 |Defines the eastern entrance to the expansion.  You can use multiple tokens to set the width of the entrance.  These tokens will be used to define the warp in and out points.
-|
 |-
 |south
 |Defines the southern entrance to the expansion.  You can use multiple tokens to set the width of the entrance.  These tokens will be used to define the warp in and out points.
-|
 |-
 |west
 |Defines the western entrance to the expansion.  You can use multiple tokens to set the width of the entrance.  These tokens will be used to define the warp in and out points.
-|
 |-
 |cavein
 |Defines the warp in point when the Player exits the Warp Room.
-|
 |-
 |caveout
-||Defines the warp out point when the Player exits the Warp Room.
-|
+|Defines the warp out point when the Player exits the Warp Room.
 |-
 |colspan="3"|Signs
 |-
 |northsign (optional)
 |Defines where the northern sign post will be placed with the name of expansion the exit leads to.
-|
 |-
 |eastsign (optional)
 |Defines where the eastern sign post will be placed with the name of expansion the exit leads to.
-|
 |-
 |southsign (optional)
 |Defines where the southern sign post will be placed with the name of expansion the exit leads to.
-|
 |-
 |westsign (optional)
 |Defines where the western sign post will be placed with the name of expansion the exit leads to.
-|
 |-
 |colspan="3"|Fish Areas
 |-
 |fish_area_start (optional)
 |Top left-hand corner of a rectangle containing the fish area to be defined.  
-|
 |-
 |fish_area_end (optional)
 |Bottom righ-hand corner of a rectangle containing the fish area to be defined.
-|
 |}
 ===Fish Area Sub Tokens ===
 Fish area sub tokens are used to provide additional details about the area.
@@ -65,41 +52,33 @@ Fish area sub tokens are used to provide additional details about the area.
 {|
 !Token
 !Purpose
-!Notes
 |-
 |displayname
 |Display name of the fish area.  This will be shown to the Player in any GUI references.
-|
 |-
 |spring
 |A space delimited list of 'fishid chance'.  These fish will be potential catches in the Spring for this area. FishId is the objectId of the fish and chance is a float between 0 and 1. 
 <br>Example:<br>
 150 .33 698 .4 706 .66 699 .2
-|
 |-
 |summer
 |A space delimited list of 'fishid chance'.  These fish will be potential catches in the Summer for this area. FishId is the objectId of the fish and chance is a float between 0 and 1. 
 <br>Example:<br>
 150 .33 698 .4 706 .66 699 .2
-|
 |-
 |fall
 |A space delimited list of 'fishid chance'.  These fish will be potential catches in the Fall for this area. FishId is the objectId of the fish and chance is a float between 0 and 1. 
 <br>Example:<br>
 150 .33 698 .4 706 .66 699 .2
-|
 |-
 |winter
 |A space delimited list of 'fishid chance'.  These fish will be potential catches in the Winter for this area. FishId is the objectId of the fish and chance is a float between 0 and 1. 
 <br>Example:<br>
 150 .33 698 .4 706 .66 699 .2
-|
 |-
 |autofill
 |If set True SDR will pick a random fish from the game fish inventory and add it to fish to each of the seasons.
-|
 |-
 |maxfishtypes
 |Sets the maximum number of fish that SDR will autofill.
-|
 |}
