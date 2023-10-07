@@ -96,10 +96,10 @@ Fish area sub tokens are used to provide additional details about the area.
 |
 |-
 |autofill
-|
+|If set True SDR will pick a random fish from the game fish inventory and add it to fish to each of the seasons.
 |
 |-
 |maxfishtypes
-|
+|Sets the maximum number of fish that SDR will autofill.
 |
 |}
