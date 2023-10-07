@@ -50,6 +50,7 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |
 |-
 |colspan="3"|Fish Areas
+|-
 |fish_area_start
 |
 |
