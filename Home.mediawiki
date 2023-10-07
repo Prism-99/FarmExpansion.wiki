@@ -93,3 +93,5 @@ There are 2 ways to add a new Farm map:
 * [[Creating a Manually Mapped Expansion|Custom Mapping]] - the expansion is mapped into a location specified in the Content Pack
 
 [[Expansion File: Auto Mapped|Complete manifest.json file]]
+
+[[Map Tokens]]
