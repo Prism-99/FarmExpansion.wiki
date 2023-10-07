@@ -51,12 +51,12 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |-
 |colspan="3"|Fish Areas
 |-
-|fish_area_start
-|
+|fish_area_start (optional)
+|Top left-hand corner of a rectangle containing the fish area to be defined.  
 |
 |-
-|fish_area_end
-|
+|fish_area_end (optional)
+|Bottom righ-hand corner of a rectangle containing the fish area to be defined.
 |
 |}
 ===Fish Area Sub Tokens ===
