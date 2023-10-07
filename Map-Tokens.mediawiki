@@ -23,6 +23,14 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |
 |
 |-
+|cavein
+|
+|
+|-
+|caveout
+|
+|
+|-
 |colspan="3"|Signs
 |-
 |northsign
@@ -42,6 +50,12 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |
 |-
 |colspan="3"|Fish Areas
-
+|fish_area_start
+|
+|
+|-
+|fish_area_end
+|
+|
 |}
 
