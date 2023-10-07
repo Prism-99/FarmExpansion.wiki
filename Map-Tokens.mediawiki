@@ -12,15 +12,15 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |
 |-
 |east
-|
+|Defines the eastern entrance to the expansion.  You can use multiple tokens to set the width of the entrance.  These tokens will be used to define the warp in and out points.
 |
 |-
 |south
-|
+|Defines the southern entrance to the expansion.  You can use multiple tokens to set the width of the entrance.  These tokens will be used to define the warp in and out points.
 |
 |-
 |west
-|
+|Defines the western entrance to the expansion.  You can use multiple tokens to set the width of the entrance.  These tokens will be used to define the warp in and out points.
 |
 |-
 |cavein
