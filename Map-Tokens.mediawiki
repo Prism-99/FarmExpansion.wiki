@@ -10,5 +10,19 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |north
 |
 |
+|-
+|east
+|
+|
+|-
+|south
+|
+|
+|-
+|west
+|
+|
+|-
+|colspan="3"|Signs
 |}
 
