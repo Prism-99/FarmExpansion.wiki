@@ -24,29 +24,29 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |
 |-
 |cavein
-|
+|Defines the warp in point when the Player exits the Warp Room.
 |
 |-
 |caveout
-|
+||Defines the warp out point when the Player exits the Warp Room.
 |
 |-
 |colspan="3"|Signs
 |-
-|northsign
-|
-|
-|-
-|eastsign
-|
+|northsign (optional)
+|Defines where the northern sign post will be placed with the name of expansion the exit leads to.
 |
 |-
-|southsign
-|
+|eastsign (optional)
+|Defines where the eastern sign post will be placed with the name of expansion the exit leads to.
 |
 |-
-|westsign
+|southsign (optional)
+|Defines where the southern sign post will be placed with the name of expansion the exit leads to.
 |
+|-
+|westsign (optional)
+|Defines where the western sign post will be placed with the name of expansion the exit leads to.
 |
 |-
 |colspan="3"|Fish Areas
