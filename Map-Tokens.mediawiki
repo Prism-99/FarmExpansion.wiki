@@ -59,4 +59,10 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |
 |
 |}
-
+===Fish Area Sub Tokens ===
+{|
+!Token
+!Purpose
+!Notes
+|-
+|}
