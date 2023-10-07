@@ -86,4 +86,12 @@ Fish area sub tokens are used to provide additional details about the area.
 |winter
 |
 |
+|-
+|autofill
+|
+|
+|-
+|maxfishtypes
+|
+|
 |}
