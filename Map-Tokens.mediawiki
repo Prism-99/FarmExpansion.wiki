@@ -60,9 +60,30 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |
 |}
 ===Fish Area Sub Tokens ===
+Fish area sub tokens are used to provide additional details about the area.
+
 {|
 !Token
 !Purpose
 !Notes
 |-
+|displayname
+|
+|
+|-
+|spring
+|
+|
+|-
+|summer
+|
+|
+|-
+|fall
+|
+|
+|-
+|winter
+|
+|
 |}
