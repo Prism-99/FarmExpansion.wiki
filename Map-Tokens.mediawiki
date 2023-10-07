@@ -53,32 +53,32 @@ Fish area sub tokens are used to provide additional details about the area.
 !Token
 !Purpose
 |-
-|displayname
+|displayname (optional)
 |Display name of the fish area.  This will be shown to the Player in any GUI references.
 |-
-|spring
+|spring (optional)
 |A space delimited list of 'fishid chance'.  These fish will be potential catches in the Spring for this area. FishId is the objectId of the fish and chance is a float between 0 and 1. 
 <br>Example:<br>
 150 .33 698 .4 706 .66 699 .2
 |-
-|summer
+|summer (optional)
 |A space delimited list of 'fishid chance'.  These fish will be potential catches in the Summer for this area. FishId is the objectId of the fish and chance is a float between 0 and 1. 
 <br>Example:<br>
 150 .33 698 .4 706 .66 699 .2
 |-
-|fall
+|fall (optional)
 |A space delimited list of 'fishid chance'.  These fish will be potential catches in the Fall for this area. FishId is the objectId of the fish and chance is a float between 0 and 1. 
 <br>Example:<br>
 150 .33 698 .4 706 .66 699 .2
 |-
-|winter
+|winter (optional)
 |A space delimited list of 'fishid chance'.  These fish will be potential catches in the Winter for this area. FishId is the objectId of the fish and chance is a float between 0 and 1. 
 <br>Example:<br>
 150 .33 698 .4 706 .66 699 .2
 |-
-|autofill
+|autofill (optional)
 |If set True SDR will pick a random fish from the game fish inventory and add it to fish to each of the seasons.
 |-
-|maxfishtypes
+|maxfishtypes (optional)
 |Sets the maximum number of fish that SDR will autofill.
 |}
