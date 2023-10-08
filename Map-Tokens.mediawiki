@@ -19,10 +19,10 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |Defines the western entrance to the expansion.  You can use multiple tokens to set the width of the entrance.  These tokens will be used to define the warp in and out points.
 |-
 |cavein
-|Defines the warp in point when the Player exits the Warp Room.
+|Defines the warp in point where the Player enters the Warp Room.
 |-
 |caveout
-|Defines the warp out point when the Player exits the Warp Room.
+|Defines the warp out point where the Player exits the Warp Room.
 |-
 |colspan="3"|Signs
 |-
