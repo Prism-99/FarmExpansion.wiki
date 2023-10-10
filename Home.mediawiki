@@ -93,5 +93,5 @@ As the player's Farm network can be very big SDR provides a warp network to move
 
 == Adding An Expansion ==
 [[Creating an Auto Mapped Expansion|Creating an Expansion]] 
-[[Expansion File: Auto Mapped|Complete manifest.json file]]
+
 
