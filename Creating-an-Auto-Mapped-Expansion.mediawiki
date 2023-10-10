@@ -63,7 +63,16 @@ The coordinates of a cave entrance on your map can be provided to allow the play
 Two PNG files are required for the content pack:
 * a thumbnail to be shown on the for sale board (300x200)
 * a thumbnail to be used for the wold map (any size, it will be scaled)
-
+{|
+|for_sale.png
+|300x200
+|To be displayed on the For Sale sign when the land goes for sale
+|-
+|mini_map.png
+|150x150
+|Used in the world map view, when the Player presses 'M'.
+ SDR will scale the supplied image to this size
+|}
 The names of these files are specified in the expansion.json file.
 
 # Expansion Info
