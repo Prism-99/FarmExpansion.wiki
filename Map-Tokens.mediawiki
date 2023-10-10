@@ -1,4 +1,4 @@
-Map tokens are used to provide details of the expansion.  The tokens are used for entrances, sign posts, cave entrance, fishing areas and mine carts.  An expansion map must has north, south, east, cavein, and caveout tokens to be a valid expansion.  All other tokens are optional.
+Map tokens are used to provide details of the expansion.  The tokens are used for entrances, sign posts, cave entrance, fishing areas and mine carts.  An expansion map must has north, south, east, cavein, and caveout tokens to be a valid expansion.  All other tokens are optional.  The Tokens are add as tile properties on the Back layer of the expansion map file.
 
 {|
 !Token
