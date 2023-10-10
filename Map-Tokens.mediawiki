@@ -1,4 +1,4 @@
-Map tokens are used to provide details of the expansion.  The tokens are used for entrances, sign posts, cave entrance, fishing areas and mine carts.  An expansion map must has north, south, east, cavein, and caveout tokens to be a valid expansion.  All other tokens are optional.  The Tokens are added as tile properties on the Back layer of the expansion map file.
+Map tokens are used to provide details of the expansion.  The tokens are used for entrances, sign posts, cave entrance, fishing areas and mine carts.  An expansion map must has north, south, east tokens to be a valid expansion.  All other tokens are optional.  The Tokens are added as tile properties on the Back layer of the expansion map file.  In order for an expansion to be shown in the Warp Room it must a cavein and caveout token defined on the map.
 
 {|
 !Token
@@ -18,10 +18,10 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |west
 |Defines the western entrance to the expansion.  You can use multiple tokens to set the width of the entrance.  These tokens will be used to define the warp in and out points.
 |-
-|cavein
+|cavein (optional)
 |Defines the warp in point where the Player enters the Warp Room.
 |-
-|caveout
+|caveout (optional)
 |Defines the warp out point where the Player exits the Warp Room.
 |-
 |colspan="3"|Signs
