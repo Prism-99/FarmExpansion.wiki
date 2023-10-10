@@ -81,6 +81,8 @@ Auto mapping only has 1 basic requirement:
 
 Note: A strongly suggested optional requirement is a Cave Entrance, to be used in the Farm Expansion Warp Network.
 
+An expansion map requires [[Map Tokens]] to identify the entrances to the expansion.  
+
 ===How It Works===
 In the expansion.json file the mod author provides the coordinates of the 4 entrances and SDR uses those values to patch in path blocks when the Farm has not been activated.  When the Farm is activated, SDR removes the path blocks to Farms beside the new map and warps are added to the neighbours of the new Farm.
 
@@ -94,4 +96,3 @@ There are 2 ways to add a new Farm map:
 
 [[Expansion File: Auto Mapped|Complete manifest.json file]]
 
-[[Map Tokens]]
