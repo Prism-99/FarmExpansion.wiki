@@ -76,7 +76,6 @@ In the expansion.json file you also specify some meta data about the mod:
      "Cost": 0,
      "Requirements": "",
      "LocationDefinition": "-1/-1/-1/-1/708 -1/708 -1/-1/-1/382 .05 770 .1 390 .25 330 1",
-     "StockedPonds": true,
      "SeasonOverride":""
 </pre>
 * LocationName - a unique name that will be used internally to reference your expansion
@@ -85,7 +84,6 @@ In the expansion.json file you also specify some meta data about the mod:
 * Cost - how many gold pieces purchase the expansion
 * Requirements - any requirements the player must meet before the expansion is available (see [[Condition Flags]] for details)
 * LocationDefinition - this defines the Foraging, Artifact and fish details (see [Modding Wiki](https://stardewvalleywiki.com/Modding:Location_data) for details)
-* StockedPonds - setting this to true will ensure that any ponds in your expansion will only have the fish you have defined.
 * SeasonOverride - specify a permanent season for your expansion (spring, summer, fall, winter)
 
 You can also specify an email to be sent to the player upon purchase of your expansion.
