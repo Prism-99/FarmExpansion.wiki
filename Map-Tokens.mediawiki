@@ -4,7 +4,7 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 !Token
 !Purpose
 |-
-|colspan="3"|<div style="text-align:center">Entrances</div>
+|colspan="3" style="text-align:center"|Entrances
 |-
 |north
 |Defines the northern entrance to the expansion.  You can use multiple tokens to set the width of the entrance.  These tokens will be used to define the warp in and out points.
