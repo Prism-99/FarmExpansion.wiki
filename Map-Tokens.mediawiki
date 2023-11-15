@@ -41,10 +41,10 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 !colspan="3"|Fish Areas
 |-
 |fish_area_start (optional)
-|Top left-hand corner of a rectangle containing the fish area to be defined.  
+|Top left-hand corner of a rectangle containing the fish area to be defined.  The value of the token is a unique name identifying the area.  
 |-
 |fish_area_end (optional)
-|Bottom righ-hand corner of a rectangle containing the fish area to be defined.
+|Bottom righ-hand corner of a rectangle containing the fish area to be defined. The value of the token is the unique name defined in the fish_area_start token.
 |-
 !colspan="3"|Mine Carts
 |-
