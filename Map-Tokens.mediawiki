@@ -24,7 +24,7 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |caveout (optional)
 |Defines the warp out point where the Player exits the Warp Room.
 |-
-|colspan="3"|Signs
+!colspan="3"|Signs
 |-
 |northsign (optional)
 |Defines where the northern sign post will be placed with the name of expansion the exit leads to.
