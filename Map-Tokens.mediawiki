@@ -50,6 +50,9 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |-
 |minecart_action (optional)
 |Identifies the square that the Player triggers the mine cart menu.  The value of the token should be 'T'.
+|-
+|minecart_landing (optional)
+|Identifies where the Player will land when this destination is picked from the Mine Cart menu.
 |}
 ===Fish Area Sub Tokens ===
 Fish area sub tokens are used to provide additional details about the area.
