@@ -53,6 +53,14 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |-
 |minecart_landing (optional)
 |Identifies where the Player will land when this destination is picked from the Mine Cart menu.
+|-
+|minecart_landing sub tokens
+|-
+|displayname
+|The name of the destination that will be shown in the Mine Cart menu.
+|-
+|direction
+|The direction the Player should be facing when they arrive at the destination Mine Cart.
 |}
 ===Fish Area Sub Tokens ===
 Fish area sub tokens are used to provide additional details about the area.
