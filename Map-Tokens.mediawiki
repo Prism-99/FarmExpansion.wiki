@@ -4,7 +4,7 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 !Token
 !Purpose
 |-
-|colspan="3" style="text-align:center"|Entrances
+!colspan="3"|Entrances
 |-
 |north
 |Defines the northern entrance to the expansion.  You can use multiple tokens to set the width of the entrance.  These tokens will be used to define the warp in and out points.
@@ -38,7 +38,7 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |westsign (optional)
 |Defines where the western sign post will be placed with the name of expansion the exit leads to.
 |-
-|colspan="3"|Fish Areas
+!colspan="3"|Fish Areas
 |-
 |fish_area_start (optional)
 |Top left-hand corner of a rectangle containing the fish area to be defined.  
@@ -46,7 +46,7 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |fish_area_end (optional)
 |Bottom righ-hand corner of a rectangle containing the fish area to be defined.
 |-
-|colspan="3"|Mine Carts
+!colspan="3"|Mine Carts
 |-
 |minecart_action (optional)
 |Identifies the square that the Player triggers the mine cart menu.  The value of the token should be 'T'.
