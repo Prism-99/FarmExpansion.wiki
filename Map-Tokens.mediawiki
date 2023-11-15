@@ -45,6 +45,11 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |-
 |fish_area_end (optional)
 |Bottom righ-hand corner of a rectangle containing the fish area to be defined.
+|-
+|colspan="3"|Mine Carts
+|-
+|minecart_action (optional)
+|Identifies the square that the Player triggers the mine cart menu.  The value of the token should be 'T'.
 |}
 ===Fish Area Sub Tokens ===
 Fish area sub tokens are used to provide additional details about the area.
