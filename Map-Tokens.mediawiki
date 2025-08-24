@@ -70,6 +70,16 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |treasure_area_end(optional)
 |Identifies the bottom right coordinate of a Treasure Area.
 |}
+===Fi{|
+!Token
+!Purpose
+|-
+|maxitems (optional)
+|
+|-
+|items_X
+|
+|}
 ===Fish Area Sub Tokens ===
 Fish area sub tokens are used to provide additional details about the area.
 
