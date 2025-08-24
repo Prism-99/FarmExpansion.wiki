@@ -70,7 +70,8 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |treasure_area_end(optional)
 |Identifies the bottom right coordinate of a Treasure Area.
 |}
-===Fi{|
+===Treasure Area Sub Tokens===
+{|
 !Token
 !Purpose
 |-
