@@ -78,7 +78,7 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |maxitems (optional)
 |
 |-
-|items_X
+|items_X (optional)
 |
 |}
 ===Fish Area Sub Tokens ===
