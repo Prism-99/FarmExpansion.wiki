@@ -64,6 +64,11 @@ Map tokens are used to provide details of the expansion.  The tokens are used fo
 |-
 !colspan="3"|Treasure Areas
 |-
+treasure_area_start(optional)
+|Identifies the top left coordinate of a Treasure Area.
+|-
+treasure_area_end(optional)
+|Identifies the bottom right coordinate of a Treasure Area.
 |}
 ===Fish Area Sub Tokens ===
 Fish area sub tokens are used to provide additional details about the area.
